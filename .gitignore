@@ -1,0 +1,51 @@
+   # Python相关
+   __pycache__/
+   *.pyc
+   *.pyo
+   *.pyd
+   .Python
+   *.so
+   .coverage
+   .coverage.*
+   .cache
+   pip-log.txt
+   pip-delete-this-directory.txt
+   .tox
+   .nox
+  .coverage
+   .coverage.*
+   .cache
+   nosetests.xml
+   coverage.xml
+   *.cover
+   *.egg
+   *.egg-info/
+   dist/
+   build/
+   eggs/
+   parts/
+   var/
+   sdist/
+   develop-eggs/
+   .installed.cfg
+   lib/
+   lib64/
+   bin/
+   
+   # 日志文件
+   log/
+   
+   # IDE相关
+   .idea/
+   .vscode/
+   *.swp
+   *.swo
+   
+   # 环境变量文件
+   .env
+   .env.local
+   .env.*.local
+   
+   # 其他
+   .DS_Store
+   

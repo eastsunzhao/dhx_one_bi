@@ -1,0 +1,39 @@
+{
+  "table_alias": "patient",
+  "join_field": "digital_patientid",
+  "platform_source_table": "patient_info",
+  "platform_fields_mapping": [
+    {
+      "source_field_name": "patient_id",
+      "source_field_type": "string",
+      "processing_logic": "SHA256_WITH_SALT",
+      "target_field_name": "encrypted_patient_id",
+      "target_field_type": "string"
+    },
+    {
+      "source_field_name": "patient_name",
+      "source_field_type": "string",
+      "processing_logic": "",
+      "target_field_name": "",
+      "target_field_type": ""
+    }
+  ],
+  "prm_source_table": "prm_patient_data",
+  "prm_fields_mapping": [
+    {
+      "source_field_name": "crm_patient_id",
+      "source_field_type": "integer",
+      "processing_logic": "SHA256_WITH_SALT",
+      "target_field_name": "crm_patient_id",
+      "target_field_type": "string"
+    },
+    {
+      "source_field_name": "contact_phone",
+      "source_field_type": "string",
+      "processing_logic": "SHA256_WITH_SALT",
+      "target_field_name": "contact_phone",
+      "target_field_type": "string"
+    }
+  ],
+  "description": "患者基本信息同步配置，用于关联平台患者数据与PRM系统患者数据"
+}

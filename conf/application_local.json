@@ -1,0 +1,36 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "server=localhost;port=5432;uid=postgres;pwd=Info@201611;database=se_ms_svr;commandtimeout=0"
+  },
+  "HttpProvider": {
+    "client": "APIHttpClient",
+    "baseUrl": "https://svr.uat.sanofidigital.cn/",
+    "tokenUrl": "https://svr.uat.sanofidigital.cn/GenerateToken",
+    "appId": "prm.one.dashboard",
+    "appSecret": "sRcI0rFPNBFnktQD",
+    "Proxy": "10.31.65.233:3128",
+    "ProxyDisable": false
+  },
+  "PrmHttpProvider": {
+    "client": "PrmAPIHttpClient",
+    "tokenUrl": "https://login.partner.microsoftonline.cn/8941539b-c8a9-4f72-bed7-8f2781243cbd/oauth2/v2.0/token",
+    "Scope": "https://admin-dev.crm.dynamics.cn/", //https://prm-rezurock-uat.api.crm.dynamics.cn/;https://admin-dev.crm.dynamics.cn/
+    "appId": "prm.one.dashboard",
+    "Client_ID": "e525b4c0-00f1-4196-a2d2-ed0a01749025", //e525b4c0-00f1-4196-a2d2-ed0a01749025 //d22facf4-c688-4071-8402-3ea012b9727e
+    "Client_Secret": "x61eRo9-N19qW86B9Uc~Z-l5HMF7FW_V99", //p8.0-V_TMlaEEbgME7d1-377Nx-lkGAP-j//k.DeL1~_M.gbNX2nrlyJu-Z1x-6u8QN1T3 //L0t8T-Yb18pY.nUccl4s5-BUM51-BHoifP
+    "grant_type": "Client_Credentials",
+    "Proxy": "10.31.65.233:3128",
+    "ProxyDisable": false
+  },
+  "DataverseProvider": {
+    "ConnectionString": "AuthType=ClientSecret;url=https://org4cda4982.crm.dynamics.cn;ClientId=4a7a1e69-0f5b-4327-aa59-463a3e59222c;ClientSecret=8u4sk0.6_5-4W5NRChUPC-8A-n2XHtt_Vq"
+  },
+  "CosBaseUrl": "https://mdm-inbound-uat-1311132962.cos.ap-shanghai.myqcloud.com/"
+}

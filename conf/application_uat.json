@@ -1,0 +1,37 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "urls": "http://*:80",
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "server=10.31.137.196;port=5432;uid=hrportal;pwd=Hj0eQ5JzLfIJNO70wtWY;database=se_ms_svr;commandtimeout=0"
+  },
+  "HttpProvider": {
+    "client": "APIHttpClient",
+    "baseUrl": "https://svr.uat.sanofidigital.cn/",
+    "tokenUrl": "https://svr.uat.sanofidigital.cn/GenerateToken",
+    "appId": "prm.one.dashboard",
+    "appSecret": "sRcI0rFPNBFnktQD",
+    "Proxy": "10.31.65.233:3128",
+    "ProxyDisable": true
+  },
+  "PrmHttpProvider": {
+    "client": "PrmAPIHttpClient",
+    "tokenUrl": "https://login.partner.microsoftonline.cn/8941539b-c8a9-4f72-bed7-8f2781243cbd/oauth2/v2.0/token",
+    "Scope": "https://admin-uat.crm.dynamics.cn/",
+    "appId": "prm.one.dashboard",
+    "grant_type": "Client_Credentials",
+    "Client_ID": "e525b4c0-00f1-4196-a2d2-ed0a01749025",
+    "Client_Secret": "x61eRo9-N19qW86B9Uc~Z-l5HMF7FW_V99", //p8.0-V_TMlaEEbgME7d1-377Nx-lkGAP-j
+    "Proxy": "10.31.65.233:3128",
+    "ProxyDisable": false
+  },
+  "DataverseProvider": {
+    "ConnectionString": "AuthType=ClientSecret;url=https://org4cda4982.crm.dynamics.cn;ClientId=4a7a1e69-0f5b-4327-aa59-463a3e59222c;ClientSecret=8u4sk0.6_5-4W5NRChUPC-8A-n2XHtt_Vq"
+  },
+  "CosBaseUrl": "https://mdm-inbound-uat-1311132962.cos.ap-shanghai.myqcloud.com/"
+}
